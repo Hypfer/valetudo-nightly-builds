@@ -1,4 +1,4 @@
-## Valetudo nightly (2026-12-13T02:35:17.767Z)
+## Valetudo nightly (2026-12-14T02:35:39.215Z)
 
 ### Features
 
@@ -10,6 +10,7 @@
 
 ### Fixes
 
+- **ui**: Fix PWA usage with basic auth enabled [`8f8ec1e`](https://github.com/Hypfer/Valetudo/commit/8f8ec1e383ffd2d7c6b9073f7799b26e353b3632)
 - **vendor.dreame**: Newer firmwares demand one command per map annotation type [`27d79e8`](https://github.com/Hypfer/Valetudo/commit/27d79e825da418929821986366d2e8b55ac8279b)
 - **mqtt**: Another culprit for unexpectly high memory usage [`4b7a64f`](https://github.com/Hypfer/Valetudo/commit/4b7a64ffdb0e30b89ddbc97ebe9d4647d5af9cfe)
 - **ui**: Hide all empty subheaders in menubar [`fd91c6a`](https://github.com/Hypfer/Valetudo/commit/fd91c6aa7ea123a6a29e8127ce8e4b90be90fb60)
