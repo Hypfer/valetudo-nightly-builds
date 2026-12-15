@@ -1,7 +1,9 @@
-## Valetudo nightly (2026-12-15T02:35:38.754Z)
+## Valetudo nightly (2026-12-15T10:00:57.652Z)
 
 ### Features
 
+- **vendor.dreame**: More quirks for the V50 and Z60 [`c5f5075`](https://github.com/Hypfer/Valetudo/commit/c5f5075d4a72ca8d627f58ed712eab31c4e875ed)
+- **vendor.dreame**: Add fan speed turbo quirk to V50 and Z60 [`e20d857`](https://github.com/Hypfer/Valetudo/commit/e20d85729f04d43b937455683587e56f8234a54d)
 - **vendor.dreame**: More Mova Z60 model IDs [`0e29823`](https://github.com/Hypfer/Valetudo/commit/0e29823d0f97a5d0e439dee3a7ea1d567f9fecb0)
 - **vendor.dreame**: More Mova V50 model IDs [`5ccb966`](https://github.com/Hypfer/Valetudo/commit/5ccb9662874fa18107518a6317d5d7eacef1879d)
 - **ui**: Split the bundle for performance improvements invisible on home wifi [`13c262f`](https://github.com/Hypfer/Valetudo/commit/13c262f387979373f045fa1612c49dd9f74f417b)
@@ -18,6 +20,7 @@
 
 ### Chores
 
+- **ui**: Bump caniuse-lite [`46632db`](https://github.com/Hypfer/Valetudo/commit/46632db5ac52fb3254bd9d9c02f92f397122135c)
 - **build**: Bump to NodeJS v26.13.1 [`ba6e118`](https://github.com/Hypfer/Valetudo/commit/ba6e118b6ccfe688c645e13423044cda81fe0f5d)
 - **ui**: Strip legacy woff font files from bundle to conserve space + bundle in map structure svgs [`c6953bd`](https://github.com/Hypfer/Valetudo/commit/c6953bd664c2cc44ca740d699e43d921cf8f8446)
 - Time is monotonically moving in one direction [`24a20f1`](https://github.com/Hypfer/Valetudo/commit/24a20f1eed04c4aba90e006713e9d9b0e01d2a14)
