@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-19T02:26:30.226Z",
+  "timestamp": "2026-12-20T02:26:27.600Z",
   "version": "9769b5dcdbc633c6cf452a5e8ad75be845a0cdbc",
   "sha256sums": {
-    "valetudo-armv7": "b1569baf2d443bd45cf52741a007c60998966b78ec4907dafee238814712a1ae",
-    "valetudo-armv7-lowmem": "4bab9eb1b6a4d0261cfccd395f60e2cfbdd248d8908edaa90fb505e1c3119af5",
-    "valetudo-aarch64": "518941b05acf1a687929e0d39b00e8dd193a2171420198961175d7effa62f587",
-    "valetudo-armv7.upx": "cfbfc180670da8674129dd252cce75314672d3cc482c1407cfe89b7d746dcec1",
-    "valetudo-armv7-lowmem.upx": "caf471cac26e1bf7868aa886faad32e9a41d783cdd173b19b5eb3889aa051e31",
-    "valetudo-aarch64.upx": "8f9cb6144eff43b6a38f455fee3bccecdb6bb0a6c8fbf7d2d366964366541f4a"
+    "valetudo-armv7": "33f358bed2415795b41c60851fd7b5528f9ccf445b2cc49c39f56d2d7663748a",
+    "valetudo-armv7-lowmem": "dd471489273705a9175e1b79017f9b96ced367d38e45c665ea0a1cc8411f7452",
+    "valetudo-aarch64": "d62250b9334b4c2865678dffdd138a9171957857ad06b4d51dc817d50dcbcdbc",
+    "valetudo-armv7.upx": "b68fab7604a1df4f9630e1b64f6ba5fcffdf3844ef987415ae740f0190878b0e",
+    "valetudo-armv7-lowmem.upx": "7039137a1a9df0463921f8db34d193df00a02b9fa631cf31628d898c45c6dd23",
+    "valetudo-aarch64.upx": "51b966013809a9fe84cc0cac7d76d633d00cc1f64e085c7b86e7d1e8e462c8c7"
   },
-  "changelog": "## Valetudo nightly (2026-12-19T02:26:30.067Z)\n"
+  "changelog": "## Valetudo nightly (2026-12-20T02:26:27.472Z)\n"
 }
