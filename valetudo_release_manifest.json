@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-28T02:30:04.399Z",
-  "version": "9769b5dcdbc633c6cf452a5e8ad75be845a0cdbc",
+  "timestamp": "2026-12-29T02:41:16.718Z",
+  "version": "45520007b330a55b141149c82edbc84f3ba59a15",
   "sha256sums": {
-    "valetudo-armv7": "b649b05706ecea4132e7512b153fafc4fdc5e0c58691741e22698a325378d0f1",
-    "valetudo-armv7-lowmem": "a7a25943fd380da6556d50ac3adeb5ddba9339a3fe15a66b5e4711c1ded34820",
-    "valetudo-aarch64": "20b6eb461ccbedbce47e6336d5acfa428a837631c9191767800c7bc0b250b8ea",
-    "valetudo-armv7.upx": "154f2ab853c509b059fbc4272e123f97ec4f953e07d8d49e4baa814db8a15eed",
-    "valetudo-armv7-lowmem.upx": "a11d6cc82772ca159fd28fbbd610e032f27614cc0a02cee10a1b1d41cb34c100",
-    "valetudo-aarch64.upx": "d47f300ae89072de1894300a9651453145f249c55136ab6acfcafc8aa9925b17"
+    "valetudo-armv7": "d0de121fc3a82306dca81a0b813b2862fc6f09f40b0da8193c575ef44dfadc7e",
+    "valetudo-armv7-lowmem": "52f75faa8ab14e827c5ff7d27318c3e0859c2df4731a6c38e621746adc9a46d1",
+    "valetudo-aarch64": "f28ed7828c03f05929e7bc156155f1d42e2fe536e2f83af0ecd5af43e381b450",
+    "valetudo-armv7.upx": "fa58c087bf413e24f9e096606baa425acf00bfd4234f6e38c9068f42322c33bb",
+    "valetudo-armv7-lowmem.upx": "544c70fcc22e2e6e9d13f26d735d37821d73c87c8e222f841994e7731879ef7c",
+    "valetudo-aarch64.upx": "84e6e5d160eea2023b5dd55099ad9fa9a2e03c075d2986f67714989e028f3535"
   },
-  "changelog": "## Valetudo nightly (2026-12-28T02:30:04.245Z)\n"
+  "changelog": "## Valetudo nightly (2026-12-29T02:41:16.553Z)\n\n### Chores\n\n- Typo [`4552000`](https://github.com/Hypfer/Valetudo/commit/45520007b330a55b141149c82edbc84f3ba59a15)\n"
 }
